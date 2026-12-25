@@ -1,0 +1,86 @@
+import time
+print("=" * 40)
+print("       VR MEDITATION APP")
+print("=" * 40)
+print("\nWelcome to Virtual Meditation!")
+print("\nSelect Your Meditation Environment:")
+print("1. Forest")
+print("2. Beach")
+print("3. Mountain")
+print("4. Garden")
+choice = input("\nEnter your choice (1-4): ")
+environments = {
+    "1": "Forest",
+    "2": "Beach",
+    "3": "Mountain",
+    "4": "Garden"
+}
+if choice not in environments:
+    print("Invalid choice! Please restart.")
+else:
+    selected = environments[choice]
+    print("\nSelected Environment:", selected)
+    print("\nRelax your mind...")
+    print("Take a deep breath.")
+    print("Close your eyes and relax.")
+    print("Enjoy your peaceful meditation!")
+    duration = input(
+        "\nEnter meditation duration in seconds: "
+    )
+    try:
+        duration = int(duration)
+        if duration <= 0:
+            print("Please enter a positive duration.")
+        else:
+            print("\nMeditation Started!")
+            for i in range(duration):
+                print(
+                    f"Meditation Time: {i+1}/{duration} seconds"
+                )
+                time.sleep(1)
+            print("\n" + "=" * 40)
+            print("   MEDITATION COMPLETED!")
+            print("=" * 40)
+            print("Environment:", selected)
+            print("Duration:", duration, "seconds")
+            print("Thank you for meditating!")
+            print("Stay Calm and Stay Healthy!")
+    except ValueError:
+        print("Please enter a valid number.")
+
+
+OUTPUT:
+Welcome to Virtual Meditation!
+
+Select Your Meditation Environment:
+1. Forest
+2. Beach
+3. Mountain
+4. Garden
+
+Enter your choice (1-4): 1
+
+Selected Environment: Forest
+
+Relax your mind...
+Take a deep breath.
+Close your eyes and relax.
+Enjoy your peaceful meditation!
+
+Enter meditation duration in seconds: 5
+
+Meditation Started!
+Meditation Time: 1/5 seconds
+Meditation Time: 2/5 seconds
+Meditation Time: 3/5 seconds
+Meditation Time: 4/5 seconds
+Meditation Time: 5/5 seconds
+
+========================================
+   MEDITATION COMPLETED!
+========================================
+Environment: Forest
+Duration: 5 seconds
+Thank you for meditating!
+Stay Calm and Stay Healthy!
+
